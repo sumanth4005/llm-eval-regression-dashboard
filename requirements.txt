@@ -1,0 +1,3 @@
+pytest>=7
+# optional, for --live:
+# openai>=1.0
